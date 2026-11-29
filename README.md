@@ -112,8 +112,5 @@ End-to-end ActionFormer implementation that finds when actions start and end in 
 ### 🐍 Contribution snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tinarawitharana/tinarawitharana/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/tinarawitharana/tinarawitharana/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
-  </picture>
+  <img src="assets/snake.svg" alt="Contribution snake" />
 </p>
