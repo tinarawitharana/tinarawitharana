@@ -8,6 +8,8 @@
   <a href="https://www.linkedin.com/in/tinara-witharana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:tnapthali@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></p>
 
+<img src="assets/grid.svg" alt="" width="100%" />
+
 </div>
 
 ### 🧠 About me
@@ -105,12 +107,4 @@ End-to-end ActionFormer implementation that finds when actions start and end in 
   <img src="https://img.shields.io/badge/Computer%20Vision-2EA043?style=flat-square" />
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
-
----
-
-### 🐍 Contribution snake
-
-<p align="center">
-  <img src="assets/snake.svg" alt="Contribution snake" />
 </p>
