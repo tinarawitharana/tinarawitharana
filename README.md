@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Tinara 👋
+# Hi, I'm Tinara 
 
 **ML Engineer · AI for Finance**
 
