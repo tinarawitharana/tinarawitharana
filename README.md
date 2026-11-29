@@ -20,7 +20,7 @@ Machine Learning graduate from Queen Mary University of London, interested in ho
 
 <p align="center">
   <a href="https://github.com/tinarawitharana/FinDocAgent">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tinarawitharana&repo=FinDocAgent&theme=tokyonight&hide_border=true&border_radius=10" alt="FinDocAgent" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tinarawitharana&repo=FinDocAgent&theme=tokyonight&hide_border=true&border_radius=10&v=2" alt="FinDocAgent" />
   </a>
   <a href="https://github.com/elamurg/settlement-exception-manager">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=elamurg&repo=settlement-exception-manager&theme=tokyonight&hide_border=true&border_radius=10" alt="Settlement Exception Manager" />
